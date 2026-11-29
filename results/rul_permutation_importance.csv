@@ -1,0 +1,9 @@
+feature,importance
+capacity_rolling_mean,17.390046695495077
+cycle_number,5.296526243739456
+mean_voltage,0.9284885412065541
+temperature_rolling_mean,0.6380293381992298
+mean_current,0.394336330283237
+mean_temperature,0.0896908381132287
+voltage_change,-0.00011486857747781986
+capacity_change,-0.00396608785554122
